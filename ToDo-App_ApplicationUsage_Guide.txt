@@ -1,0 +1,65 @@
+1. User Registration
+    Steps:
+    Navigate to the registration page (automatically shown if not logged in)
+
+    Fill in the registration form with:
+
+    Username (required)
+
+    Email (required, valid email format)
+
+    Password 
+
+    Click "Register" button
+
+    Upon successful registration, you'll be automatically redirected to the login page
+
+    Expected Behavior:
+    Success: Redirect to login page with success message
+
+    Error: Display appropriate error message ("Registration failed")
+
+2. User Login:
+
+    Steps:
+    On the login page, enter your credentials:
+
+    Username 
+
+    Password
+
+    Click "Login" button
+
+    Watch for loading spinner during authentication
+
+    Upon successful login, you'll be redirected to the protected todo dashboard
+
+    Expected Behavior:
+    Success: Redirect to protected todo page with welcome message
+
+    Error: Display "Login Failed" 
+
+3. Protected Todo Dashboard
+    Features Available:
+    View Todos: See your existing todo items
+
+    Add New Todo: Use the input field and "Add" button
+
+    Mark Complete: toggle completion status
+
+    Delete Todo: Click delete button to remove items
+
+    Logout: Click "Logout" button in navigation
+
+
+
+    Responsive design works on desktop and mobile devices
+
+4. Logout
+
+    Steps:
+    Click the "Logout" button in the header
+
+    You'll be redirected to the login page
+
+    All authentication tokens are cleared

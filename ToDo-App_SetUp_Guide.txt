@@ -1,0 +1,103 @@
+
+1. Prerequisites:
+
+    a. System Requirements:
+    i. Python 3.8+ installed on your system
+
+    ii. Node.js 16+ and npm installed
+
+    iii. Git for cloning the repository
+
+    Modern web browser (Chrome, Firefox, Safari, or Edge)
+
+    b. Recommended Development Environment:
+    i. Code editor (VS Code recommended)
+
+    ii. Terminal/Command Prompt access
+
+    iii. Stable internet connection for package installation
+
+2. Installation & Setup Guide:
+
+    Step 1: Clone the Repository
+    bash:
+    git clone <your-github-repository-url>
+    cd <project-directory>
+    Step 2: Backend Setup
+    1. Navigate to Backend Directory
+    bash:
+    cd backend
+
+3. Create Virtual Environment (Recommended)
+
+    bash:
+    # Windows
+    python -m venv venv
+    venv\Scripts\activate
+
+    # macOS/Linux
+    python3 -m venv venv
+    source venv/bin/activate
+    3. Install Python Dependencies
+    bash:
+    pip install -r requirements.txt
+    Key Dependencies Installed:
+
+
+
+4. Start the Backend Server:
+
+    bash:
+    uvicorn main:app --reload --host 0.0.0.0 --port 8000
+    
+    Expected Output:
+
+        text
+        INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+        INFO:     Started reloader process [XXXXX]
+        INFO:     Started server process [XXXXX]
+    
+    5. Verify Backend is Running
+
+    Open your browser and visit: http://localhost:8000/docs
+    You should see the FastAPI automatic interactive API documentation.
+
+5. Frontend Setup:
+
+    1. Open New Terminal Window
+    Keep the backend running and open a new terminal.
+
+    2. Navigate to Frontend Directory
+    bash:
+    cd frontend
+    3. Install Node.js Dependencies
+
+    bash:
+    npm install
+    
+    Key Dependencies Installed:
+
+    react@18.x
+
+    typescript@4.x
+
+    axios for API calls
+
+    react-router-dom for routing
+
+6. Start the Frontend Development Server
+    
+    bash:
+    npm start
+
+    Expected Output:
+
+    text
+    Compiled successfully!
+    You can now view the app in the browser.
+    Local:            http://localhost:3000
+
+5. Verify Frontend is Running:
+
+    Open your browser and visit: http://localhost:3000
+    You should see the application login page.

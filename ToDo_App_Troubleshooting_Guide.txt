@@ -1,0 +1,53 @@
+1. Backend Won't Start:
+    Problem: Port 8000 already in use
+    
+    Solution:
+
+    bash
+    # Kill process using port 8000
+    # Windows
+    netstat -ano | findstr :8000
+    taskkill /PID <PID> /F
+
+    # macOS/Linux
+    lsof -ti:8000 | xargs kill -9
+
+2. Frontend Connection Issues:
+    Problem: Frontend can't connect to backend
+    Solution:
+
+    Ensure backend is running on port 8000
+
+    Check CORS settings in backend
+
+    Verify API_URL in frontend configuration    
+
+3. Authentication Errors:
+
+    Problem: "Invalid token" or 401 errors
+    Solution:
+
+    Clear browser localStorage
+
+    Log out and log back in
+
+    Check token expiration in backend    
+
+4. Dependency Installation Issues:
+
+    Problem: npm install or pip install fails
+    Solution:
+
+    Clear cache and retry:
+
+    bash
+    # npm
+    npm cache clean --force
+    rm -rf node_modules package-lock.json
+    npm install
+
+    # pip
+    pip cache purge
+    pip install -r requirements.txt
+
+    

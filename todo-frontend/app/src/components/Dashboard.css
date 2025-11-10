@@ -1,0 +1,132 @@
+
+
+
+*, *::before, *::after {
+  box-sizing: border-box; 
+}
+
+.add-todo-form {
+  display: flex;
+  flex-wrap: wrap; /* Allow items to wrap */
+  align-items: center;
+  margin-bottom: 20px; 
+  padding: 20px; 
+  border-radius: 8px;
+  background-color: #ffffff; 
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); 
+  max-width: 100%; 
+  overflow: hidden; 
+}
+
+.add-todo-form input {
+  flex: 1 1 300px; /* Allow inputs to grow and shrink with more width */
+  margin-right: 15px; 
+  margin-bottom: 15px; 
+  padding: 15px 20px; 
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s, box-shadow 0.3s; 
+}
+.add-todo-form input:focus {
+  border-color: #007bff; /* Highlight border on focus */
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); 
+  outline: none; 
+}
+
+.add-todo-form button {
+  padding: 15px 30px; 
+  background-color: #28a745; 
+  color: white; 
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s; 
+  font-size: 1rem; 
+  min-width: 120px; 
+}
+
+.add-todo-form button:hover {
+  background-color: #218838; 
+  transform: scale(1.05); 
+}
+
+.add-todo-form button:focus {
+  outline: none; 
+  box-shadow: 0 0 5px rgba(40, 167, 69, 0.5); /* Add shadow on focus */
+}
+
+/* Responsive Styles */
+@media (max-width: 600px) {
+  .add-todo-form {
+    flex-direction: column; /* Stack input and button on smaller screens */
+  }
+
+  .add-todo-form input {
+    margin-right: 0;
+    margin-bottom: 15px; 
+    width: 100%; 
+  }
+
+  .add-todo-form button {
+    width: 100%; /* Full width button on small screens */
+  }
+}
+
+/* List item styles */
+.list-group-item {
+  display: flex;
+  justify-content: space-between; /* Align content */
+  align-items: center; 
+  padding: 15px; 
+  margin-bottom: 15px; 
+  border-radius: 5px; 
+  background-color: #f9f9f9; 
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1); 
+  transition: background-color 0.3s; 
+}
+
+/* Applying strikethrough for completed items */
+.list-group-item.completed span {
+  text-decoration: line-through; 
+  color: gray; 
+}
+
+
+/* Button styles for Todo items */
+.todo-item-buttons {
+  display: flex;
+  gap: 15px; /* Space between buttons */
+}
+
+.todo-item-button {
+  padding: 10px 15px; 
+  border-radius: 5px; 
+  cursor: pointer; 
+  font-size: 1rem; 
+  transition: background-color 0.3s, transform 0.2s; 
+  border: none; 
+}
+
+/* Styles for Undo/Complete Button */
+.todo-item-button.undo {
+  background-color: #007bff; 
+  color: white; /* Text color */
+  min-width: 100px; 
+}
+
+.todo-item-button.undo:hover {
+  background-color: #0056b3; 
+  transform: scale(1.05); 
+}
+
+/* Styles for Delete Button */
+.todo-item-button.delete {
+  background-color: #ff4757; 
+  color: white; /* Text color */
+  min-width: 100px; 
+}
+
+.todo-item-button.delete:hover {
+  background-color: #e84118;
+  transform: scale(1.05); 
+}
